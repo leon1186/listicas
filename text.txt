@@ -1,0 +1,110 @@
+head
+metodos abstractos
+
+sino tengo ninguna lista se convierte null.
+
+siempre el nodo cabeza apunta a la direccion de nuevo nodo.
+
+
+el de la cabeza guarda el del nuevo y el ultimo guarda el segundo.
+
+una imagen dice mcuho expresalo asi.
+
+en la misma pagina de envidia.
+
+
+funcion y metodo
+
+funcion def():
+
+metodo:
+class:
+    def():
+
+
+nodo nuevo guarda la direccion de memoria del otro.
+
+
+mirar los videos del  profesor :
+#################################
+
+
+primero -> enlace =nuevo 
+nuevo ->enlace =null 
+
+lenguaje c:
+
+in out err
+
+######################
+
+java:
+
+system.in 
+system.out
+system.err
+
+
+#################
+
+try to use inteliji 
+
+c++ tiene tipos de datos nativos.
+
+por eso los strings in java son objetos.
+
+
+
+################
+
+una parte se define el metodo abstracto y en el otro creamos el cuerpo.
+comillas porque es algo que creo el usuario 
+
+obj simple 
+obj puntero
+
+
+######################
+
+canal de narva buscar c++
+
+curso desde cero c++
+
+
+preguntar backend. que video es.
+
+
+
+#######################
+
+crea una clase llamada ovni con los siguientes atributos,
+tipo :1 esfera,2 platillo,3 cigarro.   
+tipo intercacional reptalianos ,3rd whatevr
+
+metodos 2 los que quieras. en el main crea un objeto sencillo y otro puntero que utilize estos metodos..
+
+
+##################################
+
+checkear estructura de datos repasar teams y el video.  y repasar c++ en los videos del profesor..
+intentar trabar en inteliji and also investigar sobre c lion
+
+
+#####################
+
+
+git init .
+git add .
+git commit -m "<cooment something >"
+
+
+if keep working on it try git status
+
+
+git remote add origin https://github.com/username/repo.git # remember to create a repository
+git branch -M main
+git push -u origin main
+
+
+
+

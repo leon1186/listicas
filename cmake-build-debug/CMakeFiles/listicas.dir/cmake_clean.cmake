@@ -1,13 +1,11 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/listicas.dir/Lista.cpp.obj"
-  "CMakeFiles/listicas.dir/Lista.cpp.obj.d"
-  "CMakeFiles/listicas.dir/Nodo.cpp.obj"
-  "CMakeFiles/listicas.dir/Nodo.cpp.obj.d"
-  "CMakeFiles/listicas.dir/main.cpp.obj"
-  "CMakeFiles/listicas.dir/main.cpp.obj.d"
-  "liblisticas.dll.a"
-  "listicas.exe"
-  "listicas.exe.manifest"
+  "CMakeFiles/listicas.dir/Lista.cpp.o"
+  "CMakeFiles/listicas.dir/Lista.cpp.o.d"
+  "CMakeFiles/listicas.dir/Nodo.cpp.o"
+  "CMakeFiles/listicas.dir/Nodo.cpp.o.d"
+  "CMakeFiles/listicas.dir/main.cpp.o"
+  "CMakeFiles/listicas.dir/main.cpp.o.d"
+  "listicas"
   "listicas.pdb"
 )
 
